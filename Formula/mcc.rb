@@ -2,26 +2,26 @@
 class Mcc < Formula
   desc "Run multiple Claude Code CLI profiles on one device"
   homepage "https://github.com/husseinAbdElaziz/multi-claude"
-  version "0.7.0"
+  version "0.7.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/husseinAbdElaziz/multi-claude/releases/download/v0.7.0/mcc-macos-arm64.tar.gz"
-      sha256 "939db81c107a4bb762ae77c76b4e7f29d7d4194c1f35b0e13d7f50791d740bb0"
+      url "https://github.com/husseinAbdElaziz/multi-claude/releases/download/v0.7.1/mcc-macos-arm64.tar.gz"
+      sha256 "e85be8058fbb39092f67a7a078335ca984d5fa5e24cafc24588d6b40af138cd9"
     else
-      url "https://github.com/husseinAbdElaziz/multi-claude/releases/download/v0.7.0/mcc-macos-x64.tar.gz"
-      sha256 "8c619ee91fa2952ecb87b55200024a7a02c1aaed3d7a43f7d2d62dad20e29799"
+      url "https://github.com/husseinAbdElaziz/multi-claude/releases/download/v0.7.1/mcc-macos-x64.tar.gz"
+      sha256 "50177594e9ea2c7336128b87254edadd2d2920c178fadf2eaa0ce5e2362e74de"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/husseinAbdElaziz/multi-claude/releases/download/v0.7.0/mcc-linux-arm64.tar.gz"
-      sha256 "1dce570e69822c4072cbb9cd3734b01d0fb72844752b71299ed940352c5cabc3"
+      url "https://github.com/husseinAbdElaziz/multi-claude/releases/download/v0.7.1/mcc-linux-arm64.tar.gz"
+      sha256 "1f1a1f6e05267fa3cb69501ffc5f0b112f6234db686f0c00fbfb21461570a2ab"
     else
-      url "https://github.com/husseinAbdElaziz/multi-claude/releases/download/v0.7.0/mcc-linux-x64.tar.gz"
-      sha256 "434f07ac4e9413ce5cc67de236e7332b1fa85f782e66f3a3319bc74ce12d93de"
+      url "https://github.com/husseinAbdElaziz/multi-claude/releases/download/v0.7.1/mcc-linux-x64.tar.gz"
+      sha256 "de9bef0353b02e6716e643c89f156134224a3cb98514efb940d6c3425f2e9683"
     end
   end
 
