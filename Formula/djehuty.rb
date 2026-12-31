@@ -4,8 +4,8 @@ class Djehuty < Formula
   desc "Fast, private AI help in the terminal"
   homepage "https://github.com/husseinAbdElaziz/djehuty"
   # The Mac archive. Linux picks its own below.
-  url "https://github.com/husseinAbdElaziz/djehuty/releases/download/v0.7.4/djehuty-0.7.4-macos-universal.tar.gz"
-  sha256 "4a9cbfa76c4f817caa1b4ca84e128fb5ca424c22959072bf731d8010fb39c741"
+  url "https://github.com/husseinAbdElaziz/djehuty/releases/download/v0.8.0/djehuty-0.8.0-macos-universal.tar.gz"
+  sha256 "bb5c39c0a24cc2834508d206daf7acc6650ecf88f8ff4bfe9192da95721b25a0"
   license "MIT"
 
   on_macos do
@@ -15,12 +15,12 @@ class Djehuty < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/husseinAbdElaziz/djehuty/releases/download/v0.7.4/djehuty-0.7.4-linux-aarch64.tar.gz"
-      sha256 "22a4841e13a701f175bf4b1aede9ec0637f8b94d7ff1baeef37ab3cc0d01d387"
+      url "https://github.com/husseinAbdElaziz/djehuty/releases/download/v0.8.0/djehuty-0.8.0-linux-aarch64.tar.gz"
+      sha256 "db68a7ce4115b4b57addcf747b3281734a7fc84d97a1bed264988d485bedd6ae"
     end
     on_intel do
-      url "https://github.com/husseinAbdElaziz/djehuty/releases/download/v0.7.4/djehuty-0.7.4-linux-x86_64.tar.gz"
-      sha256 "125e9020cb6f75f29437c2625a4b0655063d51fedea4e600e14f68e946252cec"
+      url "https://github.com/husseinAbdElaziz/djehuty/releases/download/v0.8.0/djehuty-0.8.0-linux-x86_64.tar.gz"
+      sha256 "f994fe2315bde0cb10e76f399534504dad238e951374f0834a0d6839454dda3f"
     end
   end
 
